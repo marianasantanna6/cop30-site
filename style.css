@@ -1,0 +1,231 @@
+/* ===============================
+    I. BASE 
+=============================== */
+body {
+    scroll-behavior: smooth;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+.section-padding {
+    padding-top: 90px;
+    padding-bottom: 70px;
+}
+
+/* Cor para Títulos de Card (Verde Principal) */
+.text-cop30-primary {
+    color: #388E3C !important;
+}
+
+/* ===============================
+    II. NAVBAR & LINKS
+=============================== */
+.nav-custom {
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+.nav-custom .navbar-nav .nav-link {
+    margin-right: 15px;
+    font-weight: 500;
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+/* LINKS PADRÃO  */
+.nav-custom .navbar-brand,
+.nav-custom a.nav-link,
+a:not(.btn) {
+    color: #004D40 !important; 
+    transition: color 0.2s ease, transform 0.3s ease;
+}
+
+/* Hover em Links e Navbar */
+.nav-custom a.nav-link:hover,
+a:not(.btn):hover {
+    color: #388E3C !important; 
+    transform: scale(1.1);
+}
+
+/* ===============================
+    III. BOTÕES (PALETA DE CORES)
+=============================== */
+
+/* BOTÃO PRIMÁRIO  */
+.btn-cop30-primary {
+    background-color: #388E3C !important;
+    border-color: #388E3C !important;
+    color: white !important;
+}
+.btn-cop30-primary:hover {
+    background-color: #4CAF50 !important;
+    border-color: #4CAF50 !important;
+    box-shadow: 0 4px 6px rgba(56, 142, 60, 0.3);
+}
+
+/* BOTÃO DE ACENTO */
+.btn-cop30-accent {
+    background-color: #004D40 !important;
+    border-color: #004D40 !important;
+    color: white !important;
+}
+.btn-cop30-accent:hover {
+    background-color: #016857 !important;
+    border-color: #016857 !important;
+    box-shadow: 0 4px 6px rgba(0, 77, 64, 0.3);
+}
+
+/* BOTÃO DE TEMA  */
+.btn-outline-light {
+    color: #004D40 !important; 
+    border-color: #004D40 !important;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+/* Hover do botão de Tema */
+.btn-outline-light:hover {
+    background-color: #004D40 !important; 
+    color: white !important; 
+    transform: scale(1.05);
+}
+
+/* ===============================
+    IV. FORMS E CARDS
+=============================== */
+
+/* Foco em Inputs e Selects */
+.form-control.input-cop30:focus,
+.form-select.input-cop30:focus {
+    border-color: #388E3C !important;
+    box-shadow: 0 0 0 0.25rem rgba(56, 142, 60, 0.25) !important;
+}
+
+/* Estilo para todos os Cards (Incluindo Borda) */
+.card.shadow {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border: 1px solid #004D40; 
+}
+
+/* Hover no Tema Claro - Borda e Sombra Verde Principal */
+[data-theme="light"] .card.shadow:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(56, 142, 60, 0.2) !important;
+    border-color: #388E3C;
+}
+
+/* ===============================
+    V. TEMA CLARO (LIGHT MODE)
+=============================== */
+[data-theme="light"] {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+
+/* ===============================
+    VI. TEMA ESCURO (DARK MODE)
+=============================== */
+
+[data-theme="dark"] html,
+[data-theme="dark"] body {
+    background-color: #121212 !important;
+    color: #f1f1f1 !important;
+}
+
+/* NAV E LINKS (DARK MODE) */
+[data-theme="dark"] .nav-custom {
+    background-color: #000 !important;
+    border-bottom: 1px solid #333;
+}
+[data-theme="dark"] .nav-custom .navbar-brand,
+[data-theme="dark"] .nav-custom a.nav-link {
+    color: #fff !important;
+}
+[data-theme="dark"] .nav-custom a.nav-link:hover {
+    color: #66BB6A !important; /* Verde claro de destaque */
+}
+
+/* SEÇÕES E FUNDOS (DARK MODE) */
+[data-theme="dark"] .bg-light {
+    background-color: #1b1b1b !important;
+    color: #fff !important;
+}
+
+/* TEXTOS (DARK MODE) */
+[data-theme="dark"] a:not(.btn) {
+    color: #66BB6A !important; 
+}
+[data-theme="dark"] .text-muted {
+    color: #BBBBBB !important; 
+}
+
+
+/* CARDS, LISTS, FORMS (DARK MODE) */
+[data-theme="dark"] .card {
+    background-color: #1f1f1f !important;
+    border-color: #333 !important;
+    color: white !important;
+}
+
+[data-theme="dark"] .list-group-item {
+    background-color: #1f1f1f !important;
+    border-color: #333 !important;
+    color: white !important;
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] select,
+[data-theme="dark"] textarea {
+    background-color: #1f1f1f !important;
+    color: white !important;
+    border-color: #555 !important;
+}
+[data-theme="dark"] input::placeholder {
+    color: #aaa !important;
+}
+
+/* Borda do Card no Dark Mode  */
+[data-theme="dark"] .card.shadow {
+    border: 1px solid #333 !important;
+}
+/* Hover Card Dark Mode */
+[data-theme="dark"] .card.shadow:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(102, 187, 106, 0.2) !important;
+    border-color: #66BB6A !important; 
+}
+
+/* BOTÃO DE TEMA (DARK MODE) */
+[data-theme="dark"] .btn-outline-light {
+    color: #f1f1f1 !important;
+    border-color: #f1f1f1 !important;
+}
+[data-theme="dark"] .btn-outline-light:hover {
+    background-color: #66BB6A !important;
+    border-color: #66BB6A !important;
+    color: #121212 !important;
+}
+
+/* MODAL (DARK MODE) */
+[data-theme="dark"] .modal-content {
+    background-color: #1f1f1f !important;
+    color: white !important;
+    border-color: #333 !important;
+}
+[data-theme="dark"] .btn-close {
+    filter: invert(1);
+}
+
+/* FOOTER */
+footer {
+    background: #004D40; 
+    color: #ddd;
+    padding: 20px 0;
+    text-align: center;
+}
+
+[data-theme="dark"] footer {
+    background: #000 !important;
+    color: #ccc !important;
+}

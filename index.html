@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>COP30 | Landing Page</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top nav-custom">
+  <div class="container">
+    <a class="navbar-brand brand-cop30" href="#"><img src="img/logo.png" alt="COP30 Logo" style="width: 22%;"></a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+             <li class="nav-item"><a class="nav-link" href="#impactos">Impactos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#agenda">Agenda</a></li>
+            <li class="nav-item"><a class="nav-link" href="#palestrantes">Palestrantes</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cadastros">Cadastros</a></li>
+            <li class="nav-item"><a class="nav-link" href="#recursos">Recursos</a></li>
+        </ul>
+
+        <button id="toggleTheme" class="btn btn-outline-light ms-3">Dark Mode</button>
+
+    </div>
+  </div>
+</nav>
+
+<section id="inicio" class="section-padding" style="margin-top: 70px;">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+                <h1 class="display-5 mb-4">COP30 – Conferência da ONU sobre Mudanças Climáticas</h1>
+
+                <p class="lead text-justify">
+                    A COP30 marca a 30ª edição da Conferência das Nações Unidas sobre Mudanças Climáticas,
+                    reunindo países, pesquisadores e organizações para discutir soluções que reduzam emissões,
+                    protejam ecossistemas e ampliem ações de adaptação climática. O evento busca fortalecer a
+                    cooperação global no enfrentamento da crise climática.
+                </p>
+            </div>
+
+            <div class="col-md-6 text-center">
+                <img src= "img/inicio.jpg" class="img-fluid rounded shadow">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="impactos" class="section-padding">
+    <div class="container">
+        <h2 class="text-center mb-5">Impactos das Mudanças Climáticas</h2>
+
+        <p class="lead text-justify mb-5">As mudanças climáticas representam uma das maiores ameaças do nosso tempo, afetando ecossistemas, economias e a vida humana em escala global. A COP30 busca soluções urgentes para mitigar e adaptar-se a esses desafios.</p>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card shadow h-100 p-4">
+                    <h5 class="card-title text-cop30-primary mb-3">Elevação do Nível do Mar</h5>
+                    <p class="card-text">O derretimento de geleiras e a expansão térmica dos oceanos ameaçam cidades costeiras e ilhas, deslocando populações e alterando ecossistemas marinhos.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow h-100 p-4">
+                    <h5 class="card-title text-cop30-primary mb-3">Eventos Climáticos Extremos</h5>
+                    <p class="card-text">Aumento na frequência e intensidade de secas, inundações, ondas de calor e tempestades, causando perdas agrícolas, crises hídricas e danos à infraestrutura.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow h-100 p-4">
+                    <h5 class="card-title text-cop30-primary mb-3">Perda de Biodiversidade</h5>
+                    <p class="card-text">Alterações de temperatura e habitat levam à extinção de espécies vegetais e animais, desequilibrando ecossistemas e serviços ambientais essenciais.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow h-100 p-4">
+                    <h5 class="card-title text-cop30-primary mb-3">Segurança Alimentar e Hídrica</h5>
+                    <p class="card-text">Mudanças nos padrões de chuva e temperatura afetam a produção de alimentos e a disponibilidade de água potável, especialmente em regiões vulneráveis.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow h-100 p-4">
+                    <h5 class="card-title text-cop30-primary mb-3">Impactos na Saúde Humana</h5>
+                    <p class="card-text">Aumento de doenças transmitidas por vetores, problemas respiratórios devido à poluição do ar e impactos psicológicos decorrentes de desastres naturais.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow h-100 p-4">
+                    <h5 class="card-title text-cop30-primary mb-3">Crise Migratória e Social</h5>
+                    <p class="card-text">Deslocamento de milhões de pessoas devido à desertificação, inundações e escassez de recursos, gerando conflitos e pressões sociais.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="agenda" class="section-padding">
+    <div class="container">
+        <h2 class="text-center mb-4">Agenda da COP30</h2>
+
+        <div class="row g-4" id="agendaContainer">
+            </div>
+    </div>
+</section>
+
+<section id="palestrantes" class="section-padding bg-light">
+    <div class="container">
+        <h2 class="text-center mb-4">Palestrantes</h2>
+
+        <div class="row g-4" id="palestrantesContainer">
+            </div>
+    </div>
+</section>
+
+<section id="cadastros" class="section-padding">
+    <div class="container">
+        <h2 class="text-center mb-4">Cadastro para Participação</h2>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+
+                <form class="card p-4 shadow" id="formCadastro">
+
+                    <div class="mb-3">
+                        <label class="form-label">Nome</label>
+                        <input type="text" id="nome" class="form-control input-cop30" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">E-mail</label>
+                        <input type="email" id="email" class="form-control input-cop30" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">UF</label>
+                        <select id="uf" class="form-select input-cop30" required>
+                            <option value="">Selecione...</option>
+                            <option>AC</option><option>AL</option><option>AP</option><option>AM</option>
+                            <option>BA</option><option>CE</option><option>DF</option><option>ES</option>
+                            <option>GO</option><option>MA</option><option>MT</option><option>MS</option>
+                            <option>MG</option><option>PA</option><option>PB</option><option>PR</option>
+                            <option>PE</option><option>PI</option><option>RJ</option><option>RN</option>
+                            <option>RS</option><option>RO</option><option>RR</option><option>SC</option>
+                            <option>SP</option><option>SE</option><option>TO</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Área de interesse</label>
+                        <div class="form-check">
+                            <input type="checkbox" class="form-check-input" value="Sustentabilidade">
+                            <label class="form-check-label">Sustentabilidade</label>
+                        </div>
+                        <div class="form-check">
+                            <input type="checkbox" class="form-check-input" value="Políticas Climáticas">
+                            <label class="form-check-label">Políticas Climáticas</label>
+                        </div>
+                        <div class="form-check">
+                            <input type="checkbox" class="form-check-input" value="Ciência do Clima">
+                            <label class="form-check-label">Ciência do Clima</label>
+                        </div>
+                    </div>
+
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" id="lgpd" class="form-check-input" required>
+                        <label class="form-check-label">Concordo com a política de privacidade (LGPD)</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-cop30-primary w-100">Enviar</button>
+
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="recursos" class="section-padding bg-light">
+    <div class="container">
+        <h2 class="text-center">Recursos</h2>
+
+        <ul class="list-group list-group-flush mt-4">
+            <li class="list-group-item"><a href="https://www.ipcc.ch" target="_blank">Relatórios do IPCC</a></li>
+            <li class="list-group-item"><a href="https://unfccc.int" target="_blank">UNFCCC – ONU Clima</a></li>
+            <li class="list-group-item"><a href="https://www.unesco.org/en/climate-education" target="_blank">Educação Climática – UNESCO</a></li>
+            <li class="list-group-item"><a href="https://www.oc.eco.br" target="_blank">Observatório do Clima</a></li>
+        </ul>
+    </div>
+</section>
+
+<div class="modal fade" id="modalSessao" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalTitle">Detalhes da Sessão</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body" id="modalContent">Conteúdo da sessão.</div>
+
+    </div>
+  </div>
+</div>
+
+<footer>
+    <div class="container">
+        <p>© 2025 COP30 | Página acadêmica informativa.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
